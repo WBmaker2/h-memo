@@ -242,7 +242,7 @@ git clone https://github.com/WBmaker2/h-memo-releases.git /private/tmp/h-memo-re
 cd /private/tmp/h-memo-releases-pages
 git switch --orphan gh-pages
 git rm -rf .
-cp -R /Users/kimhongnyeon/Dev/codex/h-memo/apps/web/dist/. .
+cp -R ~/Dev/codex/h-memo/apps/web/dist/. .
 touch .nojekyll
 git add .
 git commit -m "deploy: publish H Memo promo page"
